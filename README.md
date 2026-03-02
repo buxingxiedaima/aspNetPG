@@ -1,6 +1,6 @@
 # aspNetPG (.NET 10 + PostgreSQL)
 
-模块化 ASP.NET Core 后端模板，包含：
+模块化 ASP.NET Core（Controller 风格）后端模板，包含：
 - 统一 PostgreSQL 配置（EF Core + Npgsql）
 - 用户基础表（`app.users`）
 - JWT 鉴权（注册、登录、获取当前用户）
@@ -20,7 +20,7 @@
 - `Jwt:SecretKey`
 - `Jwt:ExpirationMinutes`
 
-## API
+## API（Controllers）
 
 - `POST /api/users/register`
 - `POST /api/users/login`

@@ -18,14 +18,4 @@ public static class ModuleRegistry
 
         return services;
     }
-
-    public static IEndpointRouteBuilder MapModuleEndpoints(this IEndpointRouteBuilder endpoints)
-    {
-        foreach (var module in Modules)
-        {
-            module.MapEndpoints(endpoints);
-        }
-
-        return endpoints;
-    }
 }
